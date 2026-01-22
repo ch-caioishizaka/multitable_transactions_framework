@@ -1,0 +1,13 @@
+# ACID Transactions Framework for ClickHouse
+# Python 3.10+ required
+
+# ClickHouse connection
+clickhouse-connect>=0.7.0
+
+# SQL parsing
+sqlglot>=23.0.0
+
+# Development/Testing
+pytest>=8.0.0
+pytest-cov>=4.0.0
+pyyaml>=6.0.0

@@ -1,0 +1,11 @@
+# ClickHouse connection configuration for integration tests
+# Copy this file to config.yaml and fill in your credentials
+# config.yaml is gitignored and will not be committed
+
+clickhouse:
+  host: "your-instance.clickhouse.cloud"
+  port: 8443
+  username: "default"
+  password: "your-password-here"
+  database: "default"
+  secure: true
